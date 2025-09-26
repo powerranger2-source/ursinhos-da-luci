@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;
+            background-image: url("menu.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .play img {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            cursor: pointer;
+        }
+        @media (max-width: 600px) {
+            .play img {
+                width: 64px;
+                height: 64px;
+            }
+            button {
+                font-size: 14px;
+                padding: 6px 12px;
+                top: 8px !important;
+                left: 8px !important;
+            }
+            body {
+                background-position: center top;
+            }
+        }
+    </style>
+</head>
+<body>
+     <audio id="bg-music2" loop>
+    <source src="invencible.mp3" type="audio/mpeg">
+  </audio>
+
+  <button onclick="document.getElementById('bg-music2').play()" style="position: absolute; top: 10px; left: 10px; z-index: 1000;">Play Music</button>
+  <button onclick="document.getElementById('bg-music2').pause()" style="position: absolute; top: 10px; left: 100px; z-index: 1000;">Pause Music</button>
+
+    <body>
+        <div class="play">
+            <img src="play.png" alt="play" onclick="window.location.href='index.html'">
+        </div>
+    </body>
+</body>
+</html>
